@@ -1,0 +1,77 @@
+<svg width="850" height="420" viewBox="0 0 850 420"  xmlns="http://www.w3.org/2000/svg">
+
+  <defs>
+    <linearGradient id="cyberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f2fe" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="1" dy="1" stdDeviation="2" flood-color="#000000" flood-opacity="0.5" />
+    </filter>
+  </defs>
+
+  <style>
+    .prompt    { font: bold 13px 'Fira Code', 'Cascadia Code', monospace; fill: #00f2fe; }
+    .hero      { font: 800 22px system-ui, -apple-system, 'Segoe UI', sans-serif; fill: #ffffff; letter-spacing: 0.5px; }
+    .badge-txt { font: bold 11px 'Fira Code', monospace; fill: #00f2fe; }
+    .bio       { font: 12.5px system-ui, -apple-system, sans-serif; fill: #a1a1aa; }
+    .sec-head  { font: bold 12px 'Fira Code', monospace; fill: #c084fc; letter-spacing: 2px; }
+    .label     { font: bold 12.5px 'Fira Code', monospace; fill: #71717a; }
+    .value     { font: 500 13px 'Fira Code', monospace; fill: #e4e4e7; }
+    .proj-name { font: bold 13px 'Fira Code', monospace; fill: #38bdf8; }
+    .proj-desc { font: 12px system-ui, sans-serif; fill: #a1a1aa; }
+    .link-pill { font: bold 11.5px 'Fira Code', monospace; fill: #e4e4e7; }
+  </style>
+
+  <rect x="4" y="4" width="842" height="412" rx="14" fill="#222326"
+        stroke="url(#cyberGrad)" stroke-width="2.5" filter="url(#cardShadow)" />
+
+  <image href="2.gif" x="6" y="-22" style="filter:blur(1px);" width="400" height="460"
+         opacity="0.4" preserveAspectRatio="xMidYMid meet" />
+
+  <line x1="325" y1="52" x2="325" y2="397" stroke="#2e3035" stroke-width="1" stroke-dasharray="4 4" />
+
+  <g transform="translate(345, 68)">
+    <text y="0" class="prompt">~/abdullah-al-awi $ whoami</text>
+    <text y="28" class="hero">Abdullah Alawi</text>
+
+    <rect x="255" y="11" width="165" height="22" rx="6" fill="#00f2fe" fill-opacity="0.12" stroke="#00f2fe" stroke-opacity="0.4" />
+    <text x="337" y="26" text-anchor="middle" class="badge-txt">SOFTWARE DEVELOPER</text>
+
+    <text y="52" class="bio">Crafting native desktop tools, web apps &amp; game utilities.</text>
+
+    <text y="84" class="sec-head">◈ TECH_STACK</text>
+
+    <text y="108" class="label">CORE -------</text>
+    <text x="95" y="108" class="value">C# · C++ · JavaScript · Python</text>
+
+    <text y="129" class="label">STACK ------</text>
+    <text x="95" y="129" class="value">.NET · WPF · React · Electron</text>
+
+    <text y="150" class="label">TOOLS ------</text>
+    <text x="95" y="150" class="value">Git · SQLite · Node.js · Vite</text>
+
+    <text y="186" class="sec-head">◈ FEATURED_BUILDS</text>
+
+    <rect x="0" y="198" width="230" height="44" rx="6" fill="#18191c" stroke="#2e3035" />
+    <text x="12" y="216" class="proj-name">▸ Nexus Game Launcher</text>
+    <text x="12" y="233" class="proj-desc">PC game library &amp; playtime tracker</text>
+
+    <rect x="242" y="198" width="235" height="44" rx="6" fill="#18191c" stroke="#2e3035" />
+    <text x="254" y="216" class="proj-name">▸ Arabic L10 Hub</text>
+    <text x="254" y="233" class="proj-desc">Arabic game localization platform</text>
+
+    <text y="274" class="sec-head">◈ UPLINK</text>
+
+    <a href="https://github.io" target="_blank">
+      <rect x="0" y="286" width="230" height="32" rx="6" fill="#2a2c30" stroke="#3f4248" />
+      <text x="115" y="306" text-anchor="middle" class="link-pill">🌐 abdullah-alawi.github.io</text>
+    </a>
+
+    <a href="mailto:abdullahalawi@gmail.com">
+      <rect x="242" y="286" width="235" height="32" rx="6" fill="#2a2c30" stroke="#3f4248" />
+      <text x="359" y="306" text-anchor="middle" class="link-pill">✉ abdullahalawi@gmail.com</text>
+    </a>
+  </g>
+</svg>
