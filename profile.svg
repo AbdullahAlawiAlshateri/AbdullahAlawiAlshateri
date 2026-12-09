@@ -27,7 +27,7 @@
   <rect x="4" y="4" width="842" height="412" rx="14" fill="#222326"
         stroke="url(#cyberGrad)" stroke-width="2.5" filter="url(#cardShadow)" />
 
-  <image href="2.gif" x="6" y="-22" style="filter:blur(1px);" width="400" height="460"
+  <image href="./2.gif" x="6" y="-22" style="filter:blur(1px);" width="400" height="460"
          opacity="0.4" preserveAspectRatio="xMidYMid meet" />
 
   <line x1="325" y1="52" x2="325" y2="397" stroke="#2e3035" stroke-width="1" stroke-dasharray="4 4" />
